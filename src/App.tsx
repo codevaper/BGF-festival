@@ -854,30 +854,30 @@ export function App() {
         <section
           id="tab-6-donate"
           aria-label="Tab 6 - Support & Donate"
-          className="relative space-y-5 overflow-hidden rounded-[28px] border-[1.5px] border-[#E0B96C] bg-gradient-to-br from-[#FFFDF8] via-[#FAF0DA] to-[#F3DFB8]/80 p-5 shadow-[0_20px_48px_-24px_rgba(155,96,18,0.28)] sm:p-7 lg:p-8"
+          className="relative space-y-3.5 overflow-hidden rounded-[26px] border-[1.5px] border-[#E0B96C] bg-gradient-to-br from-[#FFFDF8] via-[#FAF0DA] to-[#F3DFB8]/80 p-4 shadow-[0_20px_48px_-24px_rgba(155,96,18,0.28)] sm:p-5 lg:p-6"
         >
           <div className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-[#D95D24] via-[#E8A317] to-transparent opacity-85" />
 
-          <div className="border-b border-[#E5C686]/65 pb-4 text-center">
-            <div className="mb-1 inline-flex items-center justify-center gap-2">
-              <span className="flex h-6 w-6 items-center justify-center rounded-md bg-[#2A1205] font-royal text-xs font-extrabold text-[#FDFBF7]">
+          <div className="border-b border-[#E5C686]/65 pb-3 text-center">
+            <div className="mb-0.5 inline-flex items-center justify-center gap-2">
+              <span className="flex h-5 w-5 items-center justify-center rounded-md bg-[#2A1205] font-royal text-[11px] font-extrabold text-[#FDFBF7]">
                 6
               </span>
-              <span className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-[#BF4B16]">
+              <span className="text-[10.5px] font-extrabold uppercase tracking-[0.2em] text-[#BF4B16]">
                 GITA DAAN • SACRED CONTRIBUTION
               </span>
             </div>
-            <h2 className="font-royal text-2xl font-extrabold text-[#2A1205] sm:text-3xl">
+            <h2 className="font-royal text-xl font-extrabold text-[#2A1205] sm:text-2xl">
               Support the Bhagvad Gita Festival &amp; Gita Daan
             </h2>
           </div>
 
-          <div className="donation-merged-card group relative flex min-h-[380px] flex-col items-center justify-between gap-8 rounded-[24px] p-6 sm:p-8 lg:flex-row lg:p-10">
+          <div className="donation-merged-card group relative flex min-h-[250px] flex-col items-center justify-between gap-5 rounded-[22px] p-5 sm:p-6 lg:flex-row lg:px-7 lg:py-5">
             <div className="donation-image-left select-none">
               <img
                 src="/images/donation-seva.jpg"
                 alt="Sharing Shrimad Bhagavad Gita — Vidya Daan & Book Distribution"
-                className="h-full w-full object-cover object-[center_18%] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                className="h-full w-full object-cover object-[center_22%] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
               />
               <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#F3DFBA]/20 to-[#FBF3E2]" />
               <div className="absolute inset-0 bg-gradient-to-t from-[#E8C78F]/45 via-transparent to-[#FFFDF9]/20" />
@@ -885,61 +885,59 @@ export function App() {
 
             <div className="pointer-events-none hidden shrink-0 lg:block lg:w-[40%]" />
 
-            <div className="relative z-10 w-full space-y-5 lg:w-[60%]">
-              <div className="space-y-2.5">
-                <span className="inline-flex items-center gap-2 rounded-full border border-[#D95D24]/30 bg-white/90 px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.16em] text-[#BF4B16] shadow-sm">
-                  <Flame className="h-3.5 w-3.5 text-[#D95D24]" />
+            <div className="relative z-10 w-full space-y-3 lg:w-[60%]">
+              <div className="space-y-1.5">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-[#D95D24]/30 bg-white/90 px-3 py-0.5 text-[10px] font-extrabold uppercase tracking-[0.16em] text-[#BF4B16] shadow-sm">
+                  <Flame className="h-3 w-3 text-[#D95D24]" />
                   <span>VIDYA DAAN IS THE HIGHEST CHARITY</span>
                 </span>
 
-                <h3 className="font-royal text-2xl font-extrabold leading-tight text-[#2A1205] sm:text-4xl">
+                <h3 className="font-royal text-xl font-extrabold leading-tight text-[#2A1205] sm:text-2xl lg:text-[1.75rem]">
                   Help Place Timeless Wisdom Into Every Home
                 </h3>
 
-                <p className="text-sm font-medium leading-relaxed text-[#4A200A] sm:text-base">
-                  Your generous offering empowers the{" "}
+                <p className="text-xs font-medium leading-snug text-[#4A200A] sm:text-sm">
+                  Your offering sponsors{" "}
                   <strong className="text-[#2A1205]">
-                    Bhagvad Gita Festival 2026
+                    Bhagavad Gita copies
                   </strong>{" "}
-                  — sponsoring Bhagavad Gita copies for students, schools, and
-                  families, supporting free Sunday learning sessions, and
-                  illuminating Navi Mumbai for{" "}
+                  for students &amp; families, free Sunday sessions, and{" "}
                   <strong className="text-[#BF4B16]">
                     Har Ghar Gita Pooja &amp; Aarti
-                  </strong>
-                  .
+                  </strong>{" "}
+                  across Navi Mumbai.
                 </p>
               </div>
 
-              <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-                <div className="rounded-xl border border-[#E5C686] bg-white/85 px-3.5 py-2.5 backdrop-blur-sm">
+              <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-3">
+                <div className="rounded-xl border border-[#E5C686] bg-white/85 px-3 py-2 backdrop-blur-sm">
                   <div className="text-[10px] font-extrabold uppercase tracking-wider text-[#BF4B16]">
                     Gita Distribution
                   </div>
-                  <div className="mt-0.5 text-xs font-bold text-[#2A1205]">
-                    Sponsor copies for students &amp; homes
+                  <div className="mt-0.5 text-[11px] font-bold text-[#2A1205]">
+                    Sponsor student &amp; home copies
                   </div>
                 </div>
-                <div className="rounded-xl border border-[#E5C686] bg-white/85 px-3.5 py-2.5 backdrop-blur-sm">
+                <div className="rounded-xl border border-[#E5C686] bg-white/85 px-3 py-2 backdrop-blur-sm">
                   <div className="text-[10px] font-extrabold uppercase tracking-wider text-[#C6830A]">
                     Free Sessions
                   </div>
-                  <div className="mt-0.5 text-xs font-bold text-[#2A1205]">
-                    Open talks, circles &amp; shloka recitals
+                  <div className="mt-0.5 text-[11px] font-bold text-[#2A1205]">
+                    Talks, circles &amp; shloka recitals
                   </div>
                 </div>
-                <div className="rounded-xl border border-[#E5C686] bg-white/85 px-3.5 py-2.5 backdrop-blur-sm">
+                <div className="rounded-xl border border-[#E5C686] bg-white/85 px-3 py-2 backdrop-blur-sm">
                   <div className="text-[10px] font-extrabold uppercase tracking-wider text-[#28442E]">
                     Community Seva
                   </div>
-                  <div className="mt-0.5 text-xs font-bold text-[#2A1205]">
+                  <div className="mt-0.5 text-[11px] font-bold text-[#2A1205]">
                     Grand Gita Jayanti celebration
                   </div>
                 </div>
               </div>
 
-              <div className="flex flex-col justify-between gap-4 border-t border-[#E5C686] pt-3 sm:flex-row sm:items-center">
-                <p className="font-editorial text-lg font-bold italic text-[#BF4B16] sm:text-xl">
+              <div className="flex flex-col justify-between gap-3 border-t border-[#E5C686] pt-2.5 sm:flex-row sm:items-center">
+                <p className="font-editorial text-base font-bold italic text-[#BF4B16] sm:text-lg">
                   “Give the gift of light that never fades.”
                 </p>
 
@@ -947,10 +945,10 @@ export function App() {
                   href="https://hkmmumbai.com/tsf-pay/ggud"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex shrink-0 items-center justify-center gap-2.5 rounded-2xl border border-[#FFE4A3]/60 bg-gradient-to-r from-[#BF4B16] via-[#D95D24] to-[#E8A317] px-7 py-3.5 text-xs font-extrabold uppercase tracking-wider text-white shadow-[0_12px_28px_-8px_rgba(217,93,36,0.65)] transition-all hover:-translate-y-0.5 hover:brightness-105 active:scale-95 sm:text-sm"
+                  className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl border border-[#FFE4A3]/60 bg-gradient-to-r from-[#BF4B16] via-[#D95D24] to-[#E8A317] px-6 py-2.5 text-xs font-extrabold uppercase tracking-wider text-white shadow-[0_10px_24px_-8px_rgba(217,93,36,0.65)] transition-all hover:-translate-y-0.5 hover:brightness-105 active:scale-95"
                 >
                   <span>Donate Now</span>
-                  <ExternalLink className="h-4 w-4" />
+                  <ExternalLink className="h-3.5 w-3.5" />
                 </a>
               </div>
             </div>
