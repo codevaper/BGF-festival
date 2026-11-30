@@ -1,0 +1,397 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
+
+.font-royal {
+  font-family: "Cinzel", Georgia, serif;
+}
+
+.font-editorial {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-devanagari {
+  font-family: "Noto Serif Devanagari", serif;
+}
+
+/* Soft creamy-white sacred background */
+.sacred-cream-page {
+  background:
+    radial-gradient(circle at 10% 8%, rgba(246, 200, 108, 0.14), transparent 34%),
+    radial-gradient(circle at 90% 18%, rgba(217, 94, 32, 0.07), transparent 34%),
+    radial-gradient(circle at 50% 90%, rgba(235, 184, 82, 0.12), transparent 44%),
+    linear-gradient(180deg, #ffffff 0%, #fdfaf3 48%, #f8f1e4 100%);
+}
+
+/* TRUE SEAMLESS FEATHERING FOR HERO BANNER RIGHT IMAGE (No box edge!) */
+.hero-art-feather {
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(0, 0, 0, 0.25) 14%,
+    rgba(0, 0, 0, 0.82) 32%,
+    #000000 50%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(0, 0, 0, 0.25) 14%,
+    rgba(0, 0, 0, 0.82) 32%,
+    #000000 50%
+  );
+}
+
+@media (max-width: 1023px) {
+  .hero-art-feather {
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      #000000 52%,
+      rgba(0, 0, 0, 0.45) 78%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      #000000 52%,
+      rgba(0, 0, 0, 0.45) 78%,
+      transparent 100%
+    );
+  }
+}
+
+/* TRUE SEAMLESS FEATHERING FOR TAB 3 (BGF) LEFT GITA IMAGE */
+.bgf-art-feather {
+  -webkit-mask-image: linear-gradient(
+    to right,
+    #000000 56%,
+    rgba(0, 0, 0, 0.78) 74%,
+    rgba(0, 0, 0, 0.22) 90%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    #000000 56%,
+    rgba(0, 0, 0, 0.78) 74%,
+    rgba(0, 0, 0, 0.22) 90%,
+    transparent 100%
+  );
+}
+
+@media (max-width: 1023px) {
+  .bgf-art-feather {
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      #000000 56%,
+      rgba(0, 0, 0, 0.45) 80%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      #000000 56%,
+      rgba(0, 0, 0, 0.45) 80%,
+      transparent 100%
+    );
+  }
+}
+
+/* Luminous metallic-gold border frame for 18 Adhyayas cards (Matches Reference Image) */
+.adhyaya-gold-card {
+  background: linear-gradient(180deg, #fffdf8 0%, #fef7e8 100%);
+  border: 1.5px solid #e0b458;
+  box-shadow:
+    0 10px 26px -14px rgba(138, 86, 18, 0.28),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.85);
+}
+
+.adhyaya-gold-card:hover {
+  border-color: #c98617;
+  box-shadow:
+    0 20px 38px -16px rgba(176, 108, 18, 0.4),
+    0 0 0 3px rgba(235, 186, 86, 0.22),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.95);
+}
+
+/* Glossy metallic gradient pill badges matching reference Adhyaya cards */
+.pill-terracotta {
+  background: linear-gradient(180deg, #d8641f 0%, #a93c09 100%);
+  box-shadow: 0 4px 10px -4px rgba(169, 60, 9, 0.65);
+}
+
+.pill-gold {
+  background: linear-gradient(180deg, #d6961b 0%, #9b6306 100%);
+  box-shadow: 0 4px 10px -4px rgba(155, 99, 6, 0.65);
+}
+
+.pill-tulsi {
+  background: linear-gradient(180deg, #547d24 0%, #345211 100%);
+  box-shadow: 0 4px 10px -4px rgba(52, 82, 17, 0.65);
+}
+
+/* Modal entrance animation */
+@keyframes overlayFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-overlay-in {
+  animation: overlayFadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Warm brass scrollbar */
+.golden-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.golden-scroll::-webkit-scrollbar-track {
+  background: #f6eedc;
+}
+.golden-scroll::-webkit-scrollbar-thumb {
+  background: #d8b064;
+  border-radius: 999px;
+}
+.golden-scroll::-webkit-scrollbar-thumb:hover {
+  background: #bd8c34;
+}
+
+/* ================= TAB 4: SMOOTH INLINE EXPANDING ACCORDION (4 -> 4.1) ================= */
+.accordion-bar {
+  background: linear-gradient(135deg, #ffffff 0%, #fbf6ea 100%);
+  border: 1.5px solid rgba(198, 131, 10, 0.28);
+  box-shadow: 0 8px 24px -12px rgba(74, 32, 10, 0.08);
+  transition: all 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.accordion-bar:hover {
+  border-color: rgba(217, 93, 36, 0.58);
+  box-shadow: 0 16px 34px -14px rgba(198, 131, 10, 0.22);
+  transform: translateY(-2px);
+}
+
+.accordion-bar.is-open {
+  background: linear-gradient(180deg, #fffdf9 0%, #faf1de 100%);
+  border-color: rgba(217, 93, 36, 0.65);
+  box-shadow:
+    0 20px 42px -16px rgba(198, 131, 10, 0.26),
+    0 0 0 3px rgba(232, 163, 23, 0.12);
+}
+
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 0.36s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.28s ease;
+}
+
+.accordion-bar.is-open .accordion-panel {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.accordion-panel-inner {
+  overflow: hidden;
+}
+
+.accordion-chevron {
+  transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.accordion-bar.is-open .accordion-chevron {
+  transform: rotate(180deg);
+}
+
+/* ================= TAB 5: BUY GITA & DEVOTIONAL SHOP CARDS ================= */
+.gita-buy-card {
+  background: linear-gradient(145deg, #ffffff 0%, #fcf7eb 100%);
+  border: 1.5px solid rgba(198, 131, 10, 0.32);
+  box-shadow: 0 10px 28px -14px rgba(74, 32, 10, 0.1);
+  transition: all 0.34s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gita-buy-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(217, 93, 36, 0.7);
+  background: linear-gradient(145deg, #fffdf9 0%, #fff3dc 100%);
+  box-shadow:
+    0 22px 42px -16px rgba(217, 93, 36, 0.28),
+    0 0 0 3px rgba(232, 163, 23, 0.14);
+}
+
+.shop-banner-card {
+  background: linear-gradient(105deg, #fffdf9 0%, #f9f1df 52%, #f1dfb8 100%);
+  border: 1.5px solid rgba(198, 131, 10, 0.42);
+  box-shadow: 0 14px 34px -16px rgba(74, 32, 10, 0.12);
+  transition: all 0.34s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.shop-banner-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(53, 88, 60, 0.65);
+  box-shadow: 0 22px 44px -16px rgba(53, 88, 60, 0.22);
+}
+
+/* ================= TAB 6: DONATION SEAMLESS MERGED BANNER ================= */
+.donation-merged-card {
+  position: relative;
+  background: linear-gradient(258deg, #fffdf9 0%, #fbf3e2 50%, #f3dfba 78%, #e8c78f 100%);
+  border: 1.5px solid rgba(198, 131, 10, 0.46);
+  box-shadow:
+    0 22px 54px -18px rgba(74, 32, 10, 0.14),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.92);
+  overflow: hidden;
+}
+
+.donation-image-left {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 44%;
+  pointer-events: none;
+  z-index: 1;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 1) 48%,
+    rgba(0, 0, 0, 0.78) 70%,
+    rgba(0, 0, 0, 0.18) 88%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 1) 48%,
+    rgba(0, 0, 0, 0.78) 70%,
+    rgba(0, 0, 0, 0.18) 88%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+@media (max-width: 1023px) {
+  .donation-image-left {
+    position: relative;
+    width: 100%;
+    height: 240px;
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 60%, rgba(0, 0, 0, 0) 100%);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 60%, rgba(0, 0, 0, 0) 100%);
+  }
+}
+
+/* ================= CLOSING LIGHT SECTIONS (ONLINE LEARNING, CIRCLES, EXPERIENCES, MOVEMENT) ================= */
+.online-shell {
+  background: linear-gradient(135deg, #fffdf9 0%, #fcf4e4 55%, #f8e8ca 100%);
+  border: 1.5px solid rgba(217, 93, 36, 0.28);
+  box-shadow: 0 20px 48px -22px rgba(154, 82, 20, 0.16);
+}
+
+.circles-shell {
+  background: linear-gradient(135deg, #f9fcf8 0%, #f1f7ef 55%, #e5f0e2 100%);
+  border: 1.5px solid rgba(53, 88, 60, 0.28);
+  box-shadow: 0 20px 48px -22px rgba(40, 68, 46, 0.14);
+}
+
+.tri-subcard {
+  position: relative;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1.5px solid rgba(198, 131, 10, 0.24);
+  box-shadow: 0 10px 26px -14px rgba(74, 32, 10, 0.1);
+  transition: all 0.34s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow: hidden;
+}
+
+.tri-subcard:hover {
+  transform: translateY(-6px);
+  border-color: rgba(217, 93, 36, 0.62);
+  box-shadow:
+    0 22px 42px -16px rgba(198, 131, 10, 0.26),
+    0 0 0 3px rgba(232, 163, 23, 0.12);
+}
+
+.tri-subcard-sage {
+  position: relative;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1.5px solid rgba(53, 88, 60, 0.22);
+  box-shadow: 0 10px 26px -14px rgba(40, 68, 46, 0.1);
+  transition: all 0.34s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow: hidden;
+}
+
+.tri-subcard-sage:hover {
+  transform: translateY(-6px);
+  border-color: rgba(53, 88, 60, 0.65);
+  box-shadow:
+    0 22px 42px -16px rgba(53, 88, 60, 0.24),
+    0 0 0 3px rgba(53, 88, 60, 0.1);
+}
+
+/* Tall Editorial Experience Cards */
+.experience-tall-card {
+  position: relative;
+  background: linear-gradient(180deg, #ffffff 0%, #fcf6e8 100%);
+  border: 1.5px solid rgba(212, 163, 74, 0.45);
+  box-shadow:
+    0 16px 36px -18px rgba(128, 76, 18, 0.18),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.9);
+  transition: all 0.36s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow: hidden;
+}
+
+.experience-tall-card:hover {
+  transform: translateY(-7px);
+  border-color: #d95d24;
+  box-shadow:
+    0 26px 50px -18px rgba(217, 93, 36, 0.28),
+    0 0 0 3px rgba(245, 184, 65, 0.18);
+}
+
+/* Make It a People Movement — 4 Horizontal Interactive Bars */
+.movement-hbar {
+  position: relative;
+  background: linear-gradient(95deg, #ffffff 0%, #fdf9f0 100%);
+  border: 1.5px solid rgba(198, 131, 10, 0.28);
+  box-shadow: 0 8px 24px -14px rgba(74, 32, 10, 0.1);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow: hidden;
+}
+
+.movement-hbar:hover {
+  transform: translateX(6px);
+  border-color: rgba(217, 93, 36, 0.65);
+  background: linear-gradient(95deg, #fffdf9 0%, #fff3dd 100%);
+  box-shadow: 0 18px 36px -16px rgba(198, 131, 10, 0.28);
+}
+
+/* ================= BLACK FINALE: CREDITS, PARTNERS & SPONSORS ================= */
+.obsidian-finale {
+  position: relative;
+  background:
+    radial-gradient(circle at 18% 12%, rgba(232, 163, 23, 0.14) 0%, transparent 40%),
+    radial-gradient(circle at 86% 22%, rgba(217, 93, 36, 0.11) 0%, transparent 42%),
+    radial-gradient(circle at 50% 100%, rgba(245, 184, 65, 0.1) 0%, transparent 48%),
+    linear-gradient(180deg, #0c0907 0%, #130e0a 55%, #070504 100%);
+  border-top: 2px solid rgba(232, 163, 23, 0.5);
+  overflow: hidden;
+}
+
+.dark-association-card {
+  position: relative;
+  background: linear-gradient(145deg, #211811 0%, #15100c 100%);
+  border: 1.5px solid rgba(245, 196, 81, 0.45);
+  box-shadow: 0 20px 44px -20px rgba(0, 0, 0, 0.9);
+  overflow: hidden;
+}
+
+.dark-sponsor-slot {
+  position: relative;
+  background: linear-gradient(180deg, #1d1610 0%, #140f0b 100%);
+  border: 1px solid rgba(245, 196, 81, 0.34);
+  overflow: hidden;
+}
